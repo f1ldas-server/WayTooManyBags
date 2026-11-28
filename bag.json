@@ -1,0 +1,12 @@
+{
+  "name": "waytoomanybags",
+  "version": "1.0",
+  "description": "bag install accepts several bags at once.",
+  "format": 1,
+  "author": "",
+  "scripts": [
+    "scripts/alotofbags.py"
+  ],
+  "sounds": [],
+  "built": "2026-11-28 12:50:00"
+}
